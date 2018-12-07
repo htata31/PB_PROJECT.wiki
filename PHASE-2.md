@@ -42,11 +42,12 @@ We have used Apache – Zeppelin to show the live demo of the SQL queries and al
 ![](https://github.com/htata31/PB_PROJECT/blob/master/Phase2/Documentation/Zeppelin_Architecture.PNG)
 
 Ref : https://www.slideshare.net/KSLUG/kslug-zeppelin
-Apache – Zeppelin Installation
-Download the binary package with “all” interpreters and extract it in local.
-Go to bin -> Zeppelin.cmd in windows command prompt, to start the Zeppelin server.
-Once the server is started, goto http://localhost:8080 and click on the “Notebook” drop down and select -> create a new note
-In the top section, We have added introduction and brief note using “%md” - the markdown interpreter to insert the text
+
+* Apache – Zeppelin Installation
+* Download the binary package with “all” interpreters and extract it in local.
+* Go to bin -> Zeppelin.cmd in windows command prompt, to start the Zeppelin server.
+* Once the server is started, goto http://localhost:8080 and click on the “Notebook” drop down and select -> create a new note
+* In the top section, We have added introduction and brief note using “%md” - the markdown interpreter to insert the text
 
 
 In the second section, we load the data into Spark and run the queries to obtain the results. The below screenshot explains this.
@@ -65,9 +66,9 @@ The below folders contain the output CSV for the queries
 
 **5. Learning Outcome**
 
-*  Twitter streaming and handling huge data in Hadoop and spark
+* Twitter streaming and handling huge data in Hadoop and spark
 * Running queries to retrieve the data from Spark Data frames
-*  Data visualization to interpret the results using Apache – Zeppelin
+* Data visualization to interpret the results using Apache – Zeppelin
 * Explored other visualization tools – google charts, high charts
 
 **6. Challenges**
