@@ -1,6 +1,5 @@
 
                                        CS5540 - Principles of Big Data Management
-
                                  A system to store, analyze, and visualize Twitter’s tweets
 
                                                Project Phase 2 Report
