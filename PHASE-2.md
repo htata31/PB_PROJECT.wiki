@@ -1,11 +1,17 @@
 
-CS5540 - Principles of Big Data Management
-A system to store, analyze, and visualize Twitter’s tweets
-Project Phase 2 Report
-Team Details
-Harish Tata – hthnv
-Mastan Krishna Neeraj Padarthi –
-Saran Akkiraju – 
+                                       CS5540 - Principles of Big Data Management
+
+                                 A system to store, analyze, and visualize Twitter’s tweets
+
+                                               Project Phase 2 Report
+
+                                                  Team Details
+
+                                               Harish Tata – hthnv
+
+                                     Mastan Krishna Neeraj Padarthi – nmpkxr
+
+                                              Saran Akkiraju – saf2k
 
 Submitted contents
 1. Phase 2 report
