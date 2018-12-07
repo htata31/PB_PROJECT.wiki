@@ -4,9 +4,9 @@
                                            Project Phase 2 Report
 
 Team Details
-Harish Tata – hthnv
-Mastan Krishna Neeraj Padarthi – nmpkxr
-Saran Akkiraju – saf2k
+1. Harish Tata – hthnv
+2. Mastan Krishna Neeraj Padarthi – nmpkxr
+3. Saran Akkiraju – saf2k
 
 Submitted contents
 1. Phase 2 report
