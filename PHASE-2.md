@@ -36,7 +36,7 @@ Phase 2
 We have used Apache – Zeppelin to show the live demo of the SQL queries and also visualize the data in the real time
 
 **Apache – Zeppelin Architecture**
-
+![](https://github.com/htata31/PB_PROJECT/blob/master/Phase2/Documentation/Zeppelin_Architecture.PNG)
 
 Ref : https://www.slideshare.net/KSLUG/kslug-zeppelin
 Apache – Zeppelin Installation
