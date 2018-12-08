@@ -11,26 +11,24 @@ Team Details
 Submitted contents
 1. Phase 2 report
 2. Apache Zeppelin Json file
-3. SparkTweets.scala – Scala code file
+3. getTwitterTweets.py -ToGetTweets
 4. Jupyter Testing output files
 5. Zeppelin query and visualization Screenshots
 
-
 Goal
-Design and implement ideas using Apache Spark
- * To store the tweets in Spark SQL
- * Write queries to explore and understand the data – at least 10 queries
- * Develop interesting visualizations (e.g., pie chart, heat map, bar graphs)
+* Design and implement your ideas using Apache Spark
+* Figure out how to store the tweets in Spark SQL
+* Write interesting analytic queries to explore and understand the data – at least 10 queries (must be different conceptually)
+* Develop interesting visualizations (e.g., pie chart, heat map, bar graphs)
+
 Phase 2
 1. Tweet collection:
 *  For phase 2, we have collected new set of tweets with key words related to “ipl”, “cricbuzz”, “cricinfo”, “ndtvcricket”, "virat", "rohit" – in order to bring insights on the latest topics.
 2. Jupyter - SPARK:
 *  The Jupyter Notebook is an open-source web application that allows you to create and share documents that contain live code, equations, visualizations and narrative text
-*  We have used Scala version = 2.11.8 and then wrote the SQL queries to retrieve the results
 
 **Code to load tweet file into spark**
-
-**Result of word count**
+![](https://github.com/htata31/PB_PROJECT/blob/master/Phase2/Documentation/load_tweets.png)
 
 **3. Apache – Zeppelin**
 
@@ -48,11 +46,16 @@ Ref: https://www.slideshare.net/KSLUG/kslug-zeppelin
 * Once the server is started, goto http://localhost:8090 and click on the “Notebook” drop down and select -> create a new note
 * In the top section, We have added introduction and brief note using “%md” - the markdown interpreter to insert the text
 
+![](https://github.com/htata31/PB_PROJECT/blob/master/Phase2/Documentation/Description.png)
+
 
 In the second section, we load the data into Spark and run the queries to obtain the results. The below screenshot explains this.
 
 
 Now as the data is loaded and RDD is created for this, we run the queries
+
+![](https://github.com/htata31/PB_PROJECT/blob/master/Phase2/Documentation/load_tweets.png)
+
 ![](https://github.com/htata31/PB_PROJECT/blob/master/Phase2/Visualizations/Query1.png)
 
 ![](https://github.com/htata31/PB_PROJECT/blob/master/Phase2/Visualizations/Query1_Vis1.png)
