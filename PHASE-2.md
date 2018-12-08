@@ -23,10 +23,9 @@ Design and implement ideas using Apache Spark
  * Develop interesting visualizations (e.g., pie chart, heat map, bar graphs)
 Phase 2
 1. Tweet collection:
-*  For phase 2, we have collected new set of tweets with key words related to “ipl”, “avengers”, “Syria”, “robotics” – in order to bring insights on the latest topics.
-*  Also performed word count on the new tweets
-2. IntelliJ - SPARK:
-*  We have installed IntelliJ to simulate the SPARK environment in windows system. Then stored the collected tweet file into Spark localhost.
+*  For phase 2, we have collected new set of tweets with key words related to “ipl”, “cricbuzz”, “cricinfo”, “ndtvcricket”, "virat", "rohit" – in order to bring insights on the latest topics.
+2. Jupyter - SPARK:
+*  
 *  We have used Scala version = 2.11.8 and then wrote the SQL queries to retrieve the results
 
 **Code to load tweet file into spark**
@@ -41,12 +40,12 @@ We have used Apache – Zeppelin to show the live demo of the SQL queries and al
 
 ![](https://github.com/htata31/PB_PROJECT/blob/master/Phase2/Documentation/Zeppelin_Architecture.PNG)
 
-Ref : https://www.slideshare.net/KSLUG/kslug-zeppelin
+Ref: https://www.slideshare.net/KSLUG/kslug-zeppelin
 
 * Apache – Zeppelin Installation
 * Download the binary package with “all” interpreters and extract it in local.
 * Go to bin -> Zeppelin.cmd in windows command prompt, to start the Zeppelin server.
-* Once the server is started, goto http://localhost:8080 and click on the “Notebook” drop down and select -> create a new note
+* Once the server is started, goto http://localhost:8090 and click on the “Notebook” drop down and select -> create a new note
 * In the top section, We have added introduction and brief note using “%md” - the markdown interpreter to insert the text
 
 
@@ -119,8 +118,10 @@ Now as the data is loaded and RDD is created for this, we run the queries
 
 **4. Testing**
 
-We have tested the result of the queries in IntelliJ – Spark environment and verified the results obtained with that of the Zeppelin results.
-The below folders contain the output CSV for the queries
+We have tested the result of the queries in jupyter – Spark environment and verified the results obtained with that of the Zeppelin results.
+
+The below github link contain the visualizations for all the queries from jupyter
+https://github.com/htata31/PB_PROJECT/tree/master/Phase2/Test
 
 
 **5. Learning Outcome**
