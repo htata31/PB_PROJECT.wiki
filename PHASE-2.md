@@ -25,7 +25,7 @@ Phase 2
 1. Tweet collection:
 *  For phase 2, we have collected new set of tweets with key words related to “ipl”, “cricbuzz”, “cricinfo”, “ndtvcricket”, "virat", "rohit" – in order to bring insights on the latest topics.
 2. Jupyter - SPARK:
-*  
+*  The Jupyter Notebook is an open-source web application that allows you to create and share documents that contain live code, equations, visualizations and narrative text
 *  We have used Scala version = 2.11.8 and then wrote the SQL queries to retrieve the results
 
 **Code to load tweet file into spark**
