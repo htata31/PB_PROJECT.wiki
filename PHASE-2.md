@@ -54,6 +54,65 @@ In the second section, we load the data into Spark and run the queries to obtain
 
 
 Now as the data is loaded and RDD is created for this, we run the queries
+![](https://github.com/htata31/PB_PROJECT/blob/master/Phase2/Visualizations/Query1.png)
+
+![](https://github.com/htata31/PB_PROJECT/blob/master/Phase2/Visualizations/Query1_Vis1.png)
+![](https://github.com/htata31/PB_PROJECT/blob/master/Phase2/Visualizations/query1_vis2.png)
+
+![](https://github.com/htata31/PB_PROJECT/blob/master/Phase2/Visualizations/Query2.png)
+
+![](https://github.com/htata31/PB_PROJECT/blob/master/Phase2/Visualizations/Query2_Vis.png)
+
+![](https://github.com/htata31/PB_PROJECT/blob/master/Phase2/Visualizations/Query3.png)
+
+![](https://github.com/htata31/PB_PROJECT/blob/master/Phase2/Visualizations/Query3_Vis.png)
+
+![](https://github.com/htata31/PB_PROJECT/blob/master/Phase2/Visualizations/Query4.png)
+![](https://github.com/htata31/PB_PROJECT/blob/master/Phase2/Visualizations/Query4_2.png)
+
+![](https://github.com/htata31/PB_PROJECT/blob/master/Phase2/Visualizations/Query4_Vis.png)
+
+![](https://github.com/htata31/PB_PROJECT/blob/master/Phase2/Visualizations/Query5.png)
+
+![](https://github.com/htata31/PB_PROJECT/blob/master/Phase2/Visualizations/Query5_Vis.png)
+
+![](https://github.com/htata31/PB_PROJECT/blob/master/Phase2/Visualizations/Query6.png)
+
+![](https://github.com/htata31/PB_PROJECT/blob/master/Phase2/Visualizations/Query6_Vis.png)
+
+![](https://github.com/htata31/PB_PROJECT/blob/master/Phase2/Visualizations/Query7.png)
+
+![](https://github.com/htata31/PB_PROJECT/blob/master/Phase2/Visualizations/Query7_Vis.png)
+
+![](https://github.com/htata31/PB_PROJECT/blob/master/Phase2/Visualizations/Query8.png)
+
+![](https://github.com/htata31/PB_PROJECT/blob/master/Phase2/Visualizations/Query8_vis.png)
+
+![](https://github.com/htata31/PB_PROJECT/blob/master/Phase2/Visualizations/Query9.png)
+
+![](https://github.com/htata31/PB_PROJECT/blob/master/Phase2/Visualizations/Query9_Vis.png)
+
+![](https://github.com/htata31/PB_PROJECT/blob/master/Phase2/Visualizations/Query10.png)
+
+![](https://github.com/htata31/PB_PROJECT/blob/master/Phase2/Visualizations/Query10_Vis.png)
+
+![](https://github.com/htata31/PB_PROJECT/blob/master/Phase2/Visualizations/Query11.png)
+
+![](https://github.com/htata31/PB_PROJECT/blob/master/Phase2/Visualizations/Query11_Vis.png)
+
+![](https://github.com/htata31/PB_PROJECT/blob/master/Phase2/Visualizations/Query12.png)
+
+![](https://github.com/htata31/PB_PROJECT/blob/master/Phase2/Visualizations/Query12_Vis.png)
+
+![](https://github.com/htata31/PB_PROJECT/blob/master/Phase2/Visualizations/Query13.png)
+
+![](https://github.com/htata31/PB_PROJECT/blob/master/Phase2/Visualizations/Query14.png)
+
+![](https://github.com/htata31/PB_PROJECT/blob/master/Phase2/Visualizations/Query14_Vis.png)
+
+![](https://github.com/htata31/PB_PROJECT/blob/master/Phase2/Visualizations/Query15.png)
+
+![](https://github.com/htata31/PB_PROJECT/blob/master/Phase2/Visualizations/Query15_Vis.png)
 
 
 
