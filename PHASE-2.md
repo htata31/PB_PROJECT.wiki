@@ -12,7 +12,7 @@ Submitted contents
 1. Phase 2 report
 2. Apache Zeppelin Json file
 3. SparkTweets.scala – Scala code file
-4. Intellij Testing output files
+4. Jupyter Testing output files
 5. Zeppelin query and visualization Screenshots
 
 
