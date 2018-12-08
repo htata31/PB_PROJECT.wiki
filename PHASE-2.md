@@ -148,3 +148,6 @@ https://github.com/htata31/PB_PROJECT/tree/master/Phase2/Test
 
 Here is the GITHUB LINK
 https://github.com/htata31/PB_PROJECT/tree/master/Phase2
+
+Here is the link for tweets json file
+https://github.com/htata31/PB_PROJECT/blob/master/Phase2/Source_Code/extractTweetsM.zip
